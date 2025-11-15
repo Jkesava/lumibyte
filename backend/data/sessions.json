@@ -1,0 +1,132 @@
+{
+  "sessions": [
+    {
+      "id": "ce32d2d7-d3cb-4b80-a8fa-ef8eb72af607",
+      "title": "New Chat",
+      "history": [
+        {
+          "question": "explain ml algorithms",
+          "answer": {
+            "description": "This is a demo answer from the API.",
+            "table": [
+              [
+                "Field",
+                "Value"
+              ],
+              [
+                "Question",
+                "explain ml algorithms"
+              ],
+              [
+                "Demo Field",
+                "Demo Value"
+              ]
+            ]
+          },
+          "feedback": "dislike"
+        },
+        {
+          "question": "machine learning",
+          "answer": {
+            "description": "This is a demo answer from the API.",
+            "table": [
+              [
+                "Field",
+                "Value"
+              ],
+              [
+                "Question",
+                "machine learning"
+              ],
+              [
+                "Demo Field",
+                "Demo Value"
+              ]
+            ]
+          },
+          "feedback": null
+        }
+      ]
+    },
+    {
+      "id": "9ad2219e-0d41-46ce-a104-00383fa95cd1",
+      "title": "New Chat",
+      "history": []
+    },
+    {
+      "id": "f8355641-2e95-45d4-ad63-3561baef3554",
+      "title": "New Chat",
+      "history": [
+        {
+          "question": "hii",
+          "answer": {
+            "description": "This is a demo answer from the API.",
+            "table": [
+              [
+                "Field",
+                "Value"
+              ],
+              [
+                "Question",
+                "hii"
+              ],
+              [
+                "Demo Field",
+                "Demo Value"
+              ]
+            ]
+          },
+          "feedback": "dislike"
+        }
+      ]
+    },
+    {
+      "id": "8289e38b-5dbb-4729-8288-f994a7246ee7",
+      "title": "New Chat",
+      "history": [
+        {
+          "question": "machine learning algorithms",
+          "answer": {
+            "description": "This is a demo answer from the API.",
+            "table": [
+              [
+                "Field",
+                "Value"
+              ],
+              [
+                "Question",
+                "machine learning algorithms"
+              ],
+              [
+                "Demo Field",
+                "Demo Value"
+              ]
+            ]
+          },
+          "feedback": "like"
+        },
+        {
+          "question": "lkjkk",
+          "answer": {
+            "description": "This is a demo answer from the API.",
+            "table": [
+              [
+                "Field",
+                "Value"
+              ],
+              [
+                "Question",
+                "lkjkk"
+              ],
+              [
+                "Demo Field",
+                "Demo Value"
+              ]
+            ]
+          },
+          "feedback": null
+        }
+      ]
+    }
+  ]
+}
